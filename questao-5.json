@@ -1,0 +1,49 @@
+{
+  "clientes": {
+    "cliente_001": {
+      "nome": "João Silva",
+      "email": "joao.silva@email.com",
+      "estado": "SP"
+    },
+    "cliente_002": {
+      "nome": "Maria Souza",
+      "email": "maria.souza@email.com",
+      "estado": "RJ"
+    },
+    "cliente_003": {
+      "nome": "Carlos Mendes",
+      "email": "carlos.mendes@email.com",
+      "estado": "MG"
+    }
+  },
+  "processos": {
+    "processo_101": {
+      "id_processo": 101,
+      "valor_causa": 1500.00,
+      "status": "Ativo",
+      "estado": "SP",
+      "id_cliente": "cliente_001"
+    },
+    "processo_102": {
+      "id_processo": 102,
+      "valor_causa": 2000.00,
+      "status": "Encerrado",
+      "estado": "RJ",
+      "id_cliente": "cliente_002"
+    },
+    "processo_104": {
+      "id_processo": 104,
+      "valor_causa": 5000.00,
+      "status": "Arquivado",
+      "estado": "MG",
+      "id_cliente": "cliente_003"
+    },
+    "processo_105": {
+      "id_processo": 105,
+      "valor_causa": null,
+      "status": "Ativo",
+      "estado": "SP",
+      "id_cliente": "cliente_001"
+    }
+  }
+}
