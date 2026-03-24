@@ -58,7 +58,6 @@ def coletar_dados_inmet(municipio, uf):
     return resultado
 
 
-# Teste
 if __name__ == "__main__":
     dados = coletar_dados_inmet("Belo Horizonte", "MG")
 
